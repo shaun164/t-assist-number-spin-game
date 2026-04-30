@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>T-assist Number Wheel</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <section class="topbar" aria-label="Game header">
+        <div>
+          <p class="eyebrow">T-assist Tutorial Services</p>
+          <h1>Number Spin</h1>
+        </div>
+        <div class="scoreboard" aria-live="polite">
+          <div>
+            <span id="score">0</span>
+            <small>Score</small>
+          </div>
+          <div>
+            <span id="round">1</span>
+            <small>Round</small>
+          </div>
+          <div>
+            <span id="remaining">50</span>
+            <small>Left</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="game-shell">
+        <div class="wheel-area">
+          <div class="pointer" aria-hidden="true"></div>
+          <div id="wheel" class="wheel" aria-label="Number wheel"></div>
+          <button id="spinButton" class="spin-button" type="button">Spin</button>
+        </div>
+
+        <aside class="question-panel" aria-live="polite">
+          <div class="number-card">
+            <span class="label">Number</span>
+            <strong id="currentNumber">?</strong>
+          </div>
+
+          <div class="challenge">
+            <p id="challengeType" class="challenge-type">Ready?</p>
+            <h2 id="questionText">Spin the wheel to choose a hidden number from 1 to 50.</h2>
+            <div id="objectRow" class="object-row" aria-label="Counting objects"></div>
+          </div>
+
+          <div id="answerArea" class="answer-area"></div>
+          <p id="feedback" class="feedback">Spin the wheel to start.</p>
+        </aside>
+      </section>
+
+      <section class="teacher-tools" aria-label="Teacher tools">
+        <button id="newQuestionButton" class="secondary-button" type="button">New question</button>
+        <button id="resetButton" class="secondary-button" type="button">Reset score</button>
+        <label>
+          Number range
+          <select id="rangeSelect">
+            <option value="50">1 to 50</option>
+            <option value="20">1 to 20</option>
+            <option value="10">1 to 10</option>
+          </select>
+        </label>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
